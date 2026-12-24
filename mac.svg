@@ -1,0 +1,31 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 470">
+<defs>
+<pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.25" fill="#cdc8b8"/></pattern>
+<path id="spark" d="M0 -23Q3 -3 19 0Q3 3 0 23Q-3 3 -19 0Q-3 -3 0 -23Z"/>
+</defs>
+<rect x="34" y="24" width="490" height="420" rx="135" fill="url(#grid)"/>
+<g fill="#191916">
+<use href="#spark" x="130" y="162"/><use href="#spark" x="453" y="273"/>
+<use href="#spark" transform="translate(480 246) scale(.5)"/>
+<use href="#spark" transform="translate(272 410) scale(.65)"/>
+<g stroke="#191916" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="#ff622b">
+<use href="#spark" x="234" y="62"/>
+<g transform="translate(404 385) rotate(-23)">
+<circle r="34" fill="#fff9e8"/>
+<path d="M-31 -13C-95 -3 -59 17 0 16S93 -3 31 -13L34 -3Q51 2 0 3T-34 -3Z"/>
+</g>
+<g transform="translate(290 216) rotate(45)">
+<path d="M-34 124Q-58 175 0 296Q58 175 34 124Z"/>
+<path d="M-15 143Q-23 181 0 235Q23 181 15 143Z" fill="#fff9e8" stroke-width="4"/>
+<path d="M-68 1Q-147 47 -132 151Q-96 109 -43 104ZM68 1Q147 47 132 151Q96 109 43 104Z"/>
+<path d="M-42 96L-50 128Q0 145 50 128L42 96Z" fill="#191916"/>
+<path d="M0 -207Q-122 -94 -55 104Q0 120 55 104Q122 -94 0 -207Z" fill="#fff9e8"/>
+<path d="M0 -207Q-43 -167 -61 -113Q0 -92 61 -113Q43 -167 0 -207Z"/>
+<path d="M-62 79Q0 96 62 79L55 104Q0 120 -55 104Z"/>
+<circle cy="-20" r="54"/>
+<circle cy="-20" r="42" fill="#191916"/>
+<path d="M-17 -32L-30 -20L-17 -8M17 -32L30 -20L17 -8M6 -39L-6 -1" stroke="#fff9e8" fill="none" stroke-width="6"/>
+<path d="M-31 -144L-19 -163" stroke="#fff9e8" stroke-width="7"/>
+<path d="M-19 55H19M-14 66H14"/>
+<path d="M-99 173V222M-68 213V245M76 171V233M101 188V205" fill="none"/>
+</g></g></g></svg>
